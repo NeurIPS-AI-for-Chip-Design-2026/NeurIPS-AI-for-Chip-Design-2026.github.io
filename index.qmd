@@ -72,11 +72,12 @@ The goal is to foster discussion between the machine learning, electronic design
 | Notification | **September 29, 2026 (AoE)** |
 | Camera-ready Deadline | **October 9, 2026 (AoE)** |
 | Workshop | **December 12th, 2026, Palais des Congrès de Paris** |
-| Workshop schedule | **8:30 – 12:15 / 13:15 – 18:15** (lunch 12:15 – 13:15) |
+| Workshop schedule | **8:30 – 18:30** (lunch 12:30 – 14:00) |
 :::
 
 ## News
 
+- **November 30th 2026** - Final workshop schedule published.
 - **November 16th 2026** - Camera-ready papers are now available on [OpenReview](https://openreview.net/group?id=NeurIPS.cc/2026/Workshop/AI4ChipDesign).
 - **November 12th 2026** - Venue change: the workshop moves to the Palais des Congrès de Paris, same venue as the main NeurIPS 2026 conference.
 - **October 1st 2026** - Accepted papers notified (acceptance rate: 36.4%)
@@ -88,6 +89,24 @@ The goal is to foster discussion between the machine learning, electronic design
 ## Submission
 
 Submission is now closed. Accepted papers have been notified, and camera-ready papers are available on [OpenReview](https://openreview.net/group?id=NeurIPS.cc/2026/Workshop/AI4ChipDesign).
+
+## Workshop Schedule
+
+| Time | Session |
+| --- | --- |
+| 08:30 – 08:45 | Opening |
+| 08:45 – 09:45 | **Keynote** — Prof. Subhasish Mitra: *New AI-Ready Verification Enables AI-Boosted Chip Design* |
+| 09:45 – 10:00 | **Best Paper Presentation** — *SGAnalog: An End-to-End Circuit Benchmark from Open-Source Silicon Tapeouts*, Yueting Li et al. |
+| 10:00 – 11:00 | Poster Session & Coffee Break |
+| 11:00 – 12:00 | **Keynote** — Dr. Ruchir Puri: *Dawn of a New Era: Reimaging Designing Hardware and Software of systems with Intelligent Machines* |
+| 12:00 – 12:30 | **Paper Presentations** — *Trace, Repair, Verify: Agentic Analog Layout with gLayout*, Minxing Chu et al.<br>*Policy-Guided Monte-Carlo Tree Search for CAD-Grounded PCB Routing*, Won-Seok Choi et al. |
+| 12:30 – 14:00 | Lunch Break |
+| 14:00 – 15:00 | **Paper Presentations** — *Beyond Equivalence: Task-Level Verification Unlocks Architectural Optimizations by LLM Agents*, Felix Arnold et al.<br>*AgentDSE: Reasoning-Augmented Architectural Design Space Exploration*, Chenyu Wang et al.<br>*The Missing Knowledge Layer for Agentic EDA: Versioned Tool Documentation, LLM-Mined Ontologies, and Live Project Memory for Autonomous PPA Closure*, Shabd Sahni et al.<br>*Chip Protection Area Design: Dataset and Evaluation*, Zi Hen Lin et al. |
+| 15:00 – 16:00 | **Paper Presentations** — *Constrained Diffusion for Inverse Design of Fabricable Multi-Layer RF Passives from Partial S-Parameter Specifications*, Tommaso Dreossi et al.<br>*RouteDiff: Constraint-Aware Latent Diffusion Transformer for PCB Routing*, Han-Seul Jeong et al.<br>*Trace2Repair: LLM-Assisted Repair of Processor Performance Models from Simulation Trace Analysis*, Yang Liu and Daniel Mueller-Gritschneder<br>*InfiniVerif: Closing the Trust Gap in Agentic Hardware Design via Fully Automated Formal Verification*, Yiran Xia et al. |
+| 16:00 – 17:00 | Poster Session & Coffee Break |
+| 17:00 – 18:15 | **Industry Presentations & Panel** — Harald Kröll (Chipmind), Valerio Tenace (Chipnexus), Simon Mahns (Axiom Math), Vamshi Balanaga (Partcl) |
+| 18:15 – 18:30 | Closing Remarks |
+| 18:30 onwards | Meetup at a local bar — hosted by Partcl (details to be announced) |
 
 ## Topics of Interest
 
