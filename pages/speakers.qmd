@@ -4,7 +4,7 @@ title: "Speakers"
 
 ![AI4ChipDesign — NeurIPS 2026](../images/brand/logo.jpg){width=100%}
 
-## Confirmed Speakers
+## Keynote Speakers
 
 ::: {.speaker-card}
 
@@ -18,26 +18,78 @@ title: "Speakers"
 
 William E. Ayer Endowed Chair Professor of EE and CS, directing the Stanford Robust Systems Group and working on the leadership team of the Microelectronics Commons AI Hardware Hub. Fellow of the ACM and IEEE.
 
-**Talk: “New AI-Ready Verification Enables AI-Boosted Chip Design"**
+**Talk: "New AI-Ready Verification Enables AI-Boosted Chip Design"**
 
 :::
 
 
 ::: {.speaker-card}
 
-![](../images/speakers/xing-hu.png){width=150px}
+::: {.speaker-info}
+
+**Ruchir Puri** — *IBM Research*
+
+:::
+
+Chief Scientist of IBM Research, IBM Fellow, and Vice President of IBM Corporate Technology and Technical Community. He previously led IBM Watson as its CTO and Chief Architect, and has held technical and research leadership roles across IBM's AI businesses.
+
+**Talk: "Dawn of a New Era: Reimaging Designing Hardware and Software of systems with Intelligent Machines"**
+
+:::
+
+## Industry Presentations & Panel
+
+The industry session (17:00 – 18:15) features speakers from our sponsors:
+
+::: {.speaker-card}
 
 ::: {.speaker-info}
 
-**Xing Hu** — *Institute of Computing Technology, Chinese Academy of Sciences*
+**Harald Kröll** — *Chipmind*
 
 :::
 
-Associate professor working at the intersection of computer architecture and machine learning, with a focus on efficient, robust AI systems and AI-driven chip design.
-
-**Talk: “Qimeng: Chip Design in the Age of Foundation Models”**
+Co-Founder and CEO of Chipmind (Zürich), building design-aware AI agents for chip design teams.
 
 :::
 
-Additional speakers will be announced soon.
 
+::: {.speaker-card}
+
+::: {.speaker-info}
+
+**Valerio Tenace** — *ChipNexus*
+
+:::
+
+Co-Founder and CTO of ChipNexus, developing agentic AI software for semiconductor and hardware design.
+
+:::
+
+
+::: {.speaker-card}
+
+::: {.speaker-info}
+
+**Simon Mahns** — *Axiom Math*
+
+:::
+
+Founding Member of Technical Staff at Axiom Math, working on AI for verification and mathematics. Previously at Meta (PyTorch) and the University of Chicago.
+
+:::
+
+
+::: {.speaker-card}
+
+::: {.speaker-info}
+
+**Vamshi Balanaga** — *Partcl*
+
+:::
+
+Co-Founder and CTO of Partcl, building tools to accelerate chip design. Previously built embedded ML models at Apple and robotic systems at Carbon Robotics.
+
+:::
+
+See the full [workshop schedule](schedule.qmd) for talk times.

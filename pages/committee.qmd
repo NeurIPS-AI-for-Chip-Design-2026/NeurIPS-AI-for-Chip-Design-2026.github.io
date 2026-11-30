@@ -14,7 +14,9 @@ The organizers are pleased to recognize **Colin McKellar** (lowRISC) as the **be
 
 ## Program Committee Members
 
-The workshop organizers gratefully acknowledge the Program Committee members who contributed reviews during the peer-review process:- Miquel Alberti-Binimelis — Universitat Politècnica de Catalunya
+The workshop organizers gratefully acknowledge the Program Committee members who contributed reviews during the peer-review process:
+
+- Miquel Alberti-Binimelis — Universitat Politècnica de Catalunya
 - Aman Arora — Arizona State University
 - Yunsheng Bai — NVIDIA
 - Lukas Cavigelli — Huawei Technologies

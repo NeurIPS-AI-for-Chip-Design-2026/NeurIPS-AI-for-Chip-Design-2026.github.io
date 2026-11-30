@@ -91,6 +91,12 @@ h2::after {
 /* ---------- Callouts ------------------------------------------------- */
 .callout { background-color: var(--bg-surface); }
 .callout .callout-title-container, .callout .callout-body { color: var(--text-color); }
+/* Quarto's default-style callouts get light-gray 1px borders — match theme */
+.callout-style-default {
+  border-right-color: var(--border-color) !important;
+  border-top-color: var(--border-color) !important;
+  border-bottom-color: var(--border-color) !important;
+}
 .callout-note {
   border-left-color: #4d7ea8 !important;
   background-color: #10161c !important;
@@ -114,13 +120,46 @@ footer {
   color: var(--text-color) !important;
   padding: 2rem 0;
 }
+/* Quarto paints the footer's inner .nav-footer container white; without
+   this it shows as a white band inside the dark footer on every page. */
+.nav-footer { background-color: transparent !important; }
 footer a { color: var(--accent-color) !important; text-decoration: none; }
 footer a:hover { color: var(--accent-bright) !important; text-decoration: underline; }
 
 /* ---------- Tables ----------------------------------------------------- */
 table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+
+/* Quarto paints <table> white on full-bleed pages (the homepage uses
+   page-layout: full -> main.column-page-left) via rules like
+   .page-columns .column-page-left table { background: #fff }.
+   Same selectors, loaded later -> neutralized. */
+.page-columns .column-page table,
+.page-columns .column-page-inset table,
+.page-columns .column-page-inset-left table,
+.page-columns .column-page-left table,
+.page-columns .column-page-inset-right figcaption table {
+  background: transparent;
+}
+
+/* Bootstrap's .table hard-codes light values (--bs-table-bg: #fff etc.)
+   and applies them to cells via .table>:not(caption)>*>* (0,1,1), which
+   beats element selectors — re-point the variables instead. */
+.table {
+  --bs-table-color: var(--text-color);
+  --bs-table-bg: transparent;
+  --bs-table-border-color: var(--border-color);
+  --bs-table-accent-bg: transparent;
+  --bs-table-striped-color: var(--text-color);
+  --bs-table-striped-bg: rgba(255, 255, 255, 0.04);
+  --bs-table-hover-color: var(--accent-bright);
+  --bs-table-hover-bg: rgba(216, 168, 72, 0.08);
+}
+.table > thead {
+  border-bottom: 1px solid var(--border-color) !important; /* was light gray */
+}
+
 th {
-  background-color: var(--primary-color);
+  background-color: var(--primary-color) !important;
   color: #e8c87a !important;
   text-align: left;
   padding: 12px;
