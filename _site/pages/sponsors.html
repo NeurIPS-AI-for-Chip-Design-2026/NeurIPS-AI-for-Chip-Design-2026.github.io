@@ -32,6 +32,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
+<link href="../images/brand/mark.png" rel="icon" type="image/png">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
@@ -164,17 +165,22 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p><img src="../images/other/banner.png" class="img-fluid" style="width:100.0%"></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/brand/logo.jpg" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>AI4ChipDesign — NeurIPS 2026</figcaption>
+</figure>
+</div>
 <section id="industry-sponsors" class="level2">
 <h2 class="anchored" data-anchor-id="industry-sponsors">Industry Sponsors</h2>
-<div class="text-center">
-<p><a href="https://www.chipmind.ai/" width="200px"><img src="../images/other/chipmind_logo.png" class="img-fluid" alt="Chipmind"></a> &nbsp;&nbsp;&nbsp; <a href="https://chipnexus.ai/" width="200px"><img src="../images/other/chipnexus-logo.png" class="img-fluid" alt="ChipNexus"></a> &nbsp;&nbsp;&nbsp; <a href="https://axiomatic-ai.com/" width="200px"><img src="../images/other/Axiom.svg" class="img-fluid" alt="Axiom"></a></p>
+<div class="text-center sponsor-wall">
+<p><a href="https://www.chipmind.ai/" width="200px"><img src="../images/other/chipmind_logo.png" class="img-fluid" alt="Chipmind"></a> &nbsp;&nbsp;&nbsp; <a href="https://chipnexus.ai/" width="200px"><img src="../images/other/chipnexus-logo.png" class="img-fluid" alt="ChipNexus"></a> &nbsp;&nbsp;&nbsp; <a href="https://axiomatic-ai.com/" width="200px"><img src="../images/other/Axiom.svg" class="img-fluid" alt="Axiom"></a> &nbsp;&nbsp;&nbsp; <a href="https://partcl.com/" width="200px"><img src="../images/other/partcl-logo.png" class="img-fluid" alt="Partcl"></a></p>
 </div>
 <p>We are currently seeking industry partners to support this workshop. If you are interested in sponsoring, please contact us at neurips-ai-chip-design-2026@bsc.es.</p>
 </section>
 <section id="supporting-entities" class="level2">
 <h2 class="anchored" data-anchor-id="supporting-entities">Supporting Entities</h2>
-<div class="text-center">
+<div class="text-center sponsor-wall">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><a href="https://www.elliot-ai.eu/" width="200px"><img src="../images/other/elliot.png" class="img-fluid figure-img"></a></p>
@@ -260,7 +266,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/NeurIPS-AI-for-Chip-Design-2026\.github\.io\/");
+        var filterRegex = new RegExp('/' + window.location.host + '/');
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

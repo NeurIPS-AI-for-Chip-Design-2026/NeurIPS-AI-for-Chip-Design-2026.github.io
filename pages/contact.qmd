@@ -2,6 +2,6 @@
 title: "Contact"
 ---
 
-![](../images/other/banner.png){width=100%}
+![AI4ChipDesign — NeurIPS 2026](../images/brand/logo.jpg){width=100%}
 
 For questions, please contact: neurips-ai-chip-design-2026@bsc.es

@@ -2,19 +2,19 @@
 title: "Sponsors"
 ---
 
-![](../images/other/banner.png){width=100%}
+![AI4ChipDesign — NeurIPS 2026](../images/brand/logo.jpg){width=100%}
 
 ## Industry Sponsors
 
-::: {.text-center}
-[![Chipmind](../images/other/chipmind_logo.png)](https://www.chipmind.ai/){width=200px} &nbsp;&nbsp;&nbsp; [![ChipNexus](../images/other/chipnexus-logo.png)](https://chipnexus.ai/){width=200px} &nbsp;&nbsp;&nbsp; [![Axiom](../images/other/Axiom.svg)](https://axiomatic-ai.com/){width=200px}
+::: {.text-center .sponsor-wall}
+[![Chipmind](../images/other/chipmind_logo.png)](https://www.chipmind.ai/){width=200px} &nbsp;&nbsp;&nbsp; [![ChipNexus](../images/other/chipnexus-logo.png)](https://chipnexus.ai/){width=200px} &nbsp;&nbsp;&nbsp; [![Axiom](../images/other/Axiom.svg)](https://axiomatic-ai.com/){width=200px} &nbsp;&nbsp;&nbsp; [![Partcl](../images/other/partcl-logo.png)](https://partcl.com/){width=200px}
 :::
 
 We are currently seeking industry partners to support this workshop. If you are interested in sponsoring, please contact us at neurips-ai-chip-design-2026@bsc.es.
 
 ## Supporting Entities
 
-::: {.text-center}
+::: {.text-center .sponsor-wall}
 [![ELLIOT](../images/other/elliot.png)](https://www.elliot-ai.eu/){width=200px}
 :::
 

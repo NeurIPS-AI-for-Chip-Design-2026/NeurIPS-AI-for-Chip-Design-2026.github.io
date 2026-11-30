@@ -1,14 +1,53 @@
-/* Color Palette */
+/* ==================================================================
+   AI4ChipDesign 2026 — styles.css (dark + gold re-theme)
+   ------------------------------------------------------------------
+   Replaces the previous light/orange stylesheet. Structure mirrors
+   the original file. Colors measured from the new brand assets:
+     gold body   #d8a848   (banner)
+     gold bright #f0c078   (logo highlights)
+     asset black ~#060606-#090909 (page bg matches so assets blend)
+   ================================================================== */
+
+/* ---------- Color Palette ------------------------------------------ */
 :root {
-  --primary-color: #333333;    /* Dark Charcoal for a neutral, professional look */
-  --accent-color: #e67e22;     /* Warm Orange to match banner */
-  --text-color: #333333;
-  --light-bg: #f8f9fa;
+  --bg-page:       #0a0a0a;  /* page background — matches asset backgrounds */
+  --bg-surface:    #14130f;  /* cards, speaker cards */
+  --border-color:  #2b2820;  /* hairlines on dark */
+  --primary-color: #0d0d0c;  /* navbar, footer, table headers (was #333333) */
+  --accent-color:  #d8a848;  /* measured gold (was #e67e22 orange) */
+  --accent-bright: #f0c078;  /* headings, hover highlights */
+  --text-color:    #e6e3da;  /* body text (was #333333) */
+  --light-bg:      #121110;  /* zebra rows, secondary surfaces (was #f8f9fa) */
 }
 
-/* Typography */
+/* ---------- Dark base (site renders with Bootstrap light underneath;
+   these flip the chrome) -------------------------------------------- */
+body {
+  background-color: var(--bg-page);
+  color: var(--text-color);
+  --bs-body-bg: var(--bg-page);
+  --bs-body-color: var(--text-color);
+  --bs-border-color: var(--border-color);
+  --bs-link-color: var(--accent-color);
+  --bs-link-hover-color: var(--accent-bright);
+}
+a { color: var(--accent-color); }
+a:hover { color: var(--accent-bright); }
+code { background-color: #1c1a14; color: #e8c87a; }
+pre { background-color: #12110d; border: 1px solid var(--border-color); }
+hr { border-color: var(--border-color); opacity: 1; }
+
+/* Margin TOC ("On this page") */
+.sidebar .nav-link, nav[role="doc-toc"] .nav-link { color: var(--text-color); }
+.sidebar .nav-link:hover, nav[role="doc-toc"] .nav-link:hover,
+.sidebar .nav-link.active, nav[role="doc-toc"] .nav-link.active {
+  color: var(--accent-bright);
+  border-left-color: var(--accent-color);
+}
+
+/* ---------- Typography ---------------------------------------------- */
 h1, h2, h3, h4 {
-  color: var(--primary-color);
+  color: var(--accent-bright);
   font-weight: 700;
   letter-spacing: -0.02em;
 }
@@ -33,145 +72,140 @@ h2::after {
   flex: 1;
   margin-left: 15px;
   height: 1px;
-  background: #ddd;
+  background: var(--border-color); /* was #ddd */
 }
 
-/* Navbar & Brand elements */
+/* ---------- Navbar & Brand elements --------------------------------- */
 .navbar {
   background-color: var(--primary-color) !important;
   border-bottom: 4px solid var(--accent-color);
 }
-
-.navbar-nav .nav-link {
-  color: white !important;
+.navbar-nav .nav-link { color: var(--text-color) !important; }
+.navbar-nav .nav-link:hover { color: var(--accent-color) !important; }
+.navbar-brand { color: var(--accent-bright) !important; font-weight: 700; }
+.navbar-brand img.brand-mark {
+  height: 30px; width: auto; margin-right: 0.5rem; border-radius: 4px;
 }
+.navbar-nav .nav-link.active { color: var(--accent-color) !important; font-weight: bold; }
 
-.navbar-brand {
-  color: white !important;
-  font-weight: 700;
+/* ---------- Callouts ------------------------------------------------- */
+.callout { background-color: var(--bg-surface); }
+.callout .callout-title-container, .callout .callout-body { color: var(--text-color); }
+.callout-note {
+  border-left-color: #4d7ea8 !important;
+  background-color: #10161c !important;
 }
-
-.navbar-nav .nav-link.active {
-  color: var(--accent-color) !important;
-  font-weight: bold;
+.callout-warning {
+  border-left-color: var(--accent-color) !important;
+  background-color: #1a150c !important;
 }
-
-/* Callout optimization */
 .callout-important {
   border-left-color: var(--accent-color) !important;
-  background-color: #fffbf5 !important;
+  background-color: #171307 !important;
 }
-
 .callout-important .callout-header {
   background-color: var(--accent-color) !important;
-  color: white !important;
+  color: #0a0a0a !important; /* dark text on gold header */
 }
 
-/* Footer */
+/* ---------- Footer ---------------------------------------------------- */
 footer {
   background-color: var(--primary-color);
-  color: white !important;
+  color: var(--text-color) !important;
   padding: 2rem 0;
 }
+footer a { color: var(--accent-color) !important; text-decoration: none; }
+footer a:hover { color: var(--accent-bright) !important; text-decoration: underline; }
 
-footer a {
-  color: var(--accent-color) !important;
-  text-decoration: none;
-}
-
-footer a:hover {
-  text-decoration: underline;
-}
-
-/* Tables */
-table {
-  border-collapse: collapse;
-  width: 100%;
-  margin: 1rem 0;
-}
-
+/* ---------- Tables ----------------------------------------------------- */
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
 th {
   background-color: var(--primary-color);
-  color: white !important;
+  color: #e8c87a !important;
   text-align: left;
   padding: 12px;
 }
-
 td {
   padding: 12px;
-  border-bottom: 1px solid #eee;
+  border-bottom: 1px solid var(--border-color); /* was #eee */
+  color: var(--text-color);
 }
+tr:nth-child(even) { background-color: var(--light-bg); }
 
-tr:nth-child(even) {
-  background-color: var(--light-bg);
-}
-
-/* Hero Section */
+/* ---------- Hero Section ------------------------------------------------ */
 .hero {
   text-align: center;
-  padding: 2rem 0;
-  background-color: var(--light-bg);
+  padding: 2rem 0 1.6rem;
+  background-color: var(--bg-page); /* matches banner bg -> seamless */
   margin-bottom: 2rem;
-  border-radius: 8px;
+  border-radius: 0;                 /* was 8px — let the banner bleed */
 }
-
 .hero h1 {
   border-bottom: none;
   font-size: 3rem;
   margin-top: 1rem;
 }
+/* date/venue kicker under the banner */
+.hero .hero-kicker {
+  color: #b8a87e;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  margin-top: 1.1rem;
+}
 
-/* Quick Links Grid */
+/* ---------- Golden swoosh divider --------------------------------------- */
+/* <img class="gold-divider" src="images/brand/lines-tight.jpg" alt=""> */
+.gold-divider {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 2.5rem 0;
+  opacity: 0.9;
+}
+
+/* ---------- Quick Links Grid --------------------------------------------- */
 .quick-links-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 1.5rem;
   margin-bottom: 3rem;
 }
-
 .quick-link-card {
   padding: 1.5rem;
-  border: 1px solid #ddd;
+  border: 1px solid var(--border-color); /* was #ddd */
   border-radius: 8px;
   transition: all 0.3s ease;
-  background: white;
+  background: var(--bg-surface);         /* was white */
 }
-
 .quick-link-card:hover {
   border-color: var(--accent-color);
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
   transform: translateY(-5px);
 }
+.quick-link-card h3 { margin-top: 0; margin-bottom: 0.5rem; }
+.quick-link-card a { color: var(--accent-color); text-decoration: none; }
+.quick-link-card a:hover { color: var(--accent-bright); text-decoration: underline; }
 
-.quick-link-card h3 {
-  margin-top: 0;
-  margin-bottom: 0.5rem;
+/* ---------- Sponsor logos ------------------------------------------------- */
+/* Light chips keep every sponsor logo readable on the dark background,
+   whatever its native colors (several marks are near-black). */
+.sponsor-wall img {
+  background-color: #f7f4ec;
+  border-radius: 10px;
+  padding: 14px 22px;
+  margin: 0.6rem 0.5rem;
+  display: inline-block;
 }
 
-.quick-link-card a {
-  color: var(--accent-color);
-  text-decoration: none;
-}
-
-.quick-link-card a:hover {
-  text-decoration: underline;
-}
-
-/* Speaker Cards */
+/* ---------- Speaker Cards -------------------------------------------------- */
 .speaker-card {
   padding: 1.5rem;
   border-left: 5px solid var(--accent-color);
-  background-color: var(--light-bg);
+  background-color: var(--bg-surface);   /* was --light-bg */
   margin-bottom: 1.5rem;
   border-radius: 0 8px 8px 0;
   transition: transform 0.2s ease;
 }
-
-.speaker-card:hover {
-  transform: translateX(5px);
-}
-
-.speaker-info {
-  font-size: 1.1rem;
-  margin-bottom: 0.5rem;
-}
+.speaker-card:hover { transform: translateX(5px); }
+.speaker-info { font-size: 1.1rem; margin-bottom: 0.5rem; }

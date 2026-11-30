@@ -4,11 +4,13 @@ page-layout: full
 ---
 
 ::: {.hero}
-![](images/other/banner_unamed.png){width=100%}
+![AI4ChipDesign — NeurIPS 2026 Workshop](images/brand/banner.jpg){width=100%}
 
-# AI for Chip Design
-**NeurIPS 2026 Workshop**  
-**Date & Location:** December 12th, 2026, Palais des Congrès de Paris, 2 Pl. de la Porte Maillot, 75017 Paris, France.
+<h1 class="visually-hidden">AI for Chip Design — NeurIPS 2026 Workshop</h1>
+
+::: {.hero-kicker}
+December 12th, 2026 · Palais des Congrès de Paris, 2 Pl. de la Porte Maillot, 75017 Paris, France
+:::
 :::
 
 ::: {.callout-note appearance="simple" icon="true"}
@@ -55,6 +57,8 @@ Get in touch with the organizers.
 :::
 :::
 
+![](images/brand/lines-tight.jpg){.gold-divider}
+
 ---
 
 This workshop brings together researchers and practitioners working at the intersection of artificial intelligence and semiconductor design.
@@ -89,6 +93,8 @@ The goal is to foster discussion between the machine learning, electronic design
 ## Submission
 
 Submission is now closed. Accepted papers have been notified, and camera-ready papers are available on [OpenReview](https://openreview.net/group?id=NeurIPS.cc/2026/Workshop/AI4ChipDesign).
+
+![](images/brand/lines-tight.jpg){.gold-divider}
 
 ## Workshop Schedule
 
@@ -129,5 +135,9 @@ We particularly encourage submissions that promote reproducibility through open-
 ## Contact
 
 For questions, please contact: neurips-ai-chip-design-2026@bsc.es
+
+::: {.text-center}
+![](images/brand/logo.jpg){width=70% alt="AI4ChipDesign — NeurIPS 2026"}
+:::
 
 

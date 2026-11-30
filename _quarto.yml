@@ -6,6 +6,8 @@ project:
 website:
   title: "AI for Chip Design"
 
+  favicon: images/brand/mark.png
+
   navbar:
     pinned: true
 
