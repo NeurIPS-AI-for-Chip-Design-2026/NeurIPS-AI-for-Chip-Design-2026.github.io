@@ -25,6 +25,8 @@ William E. Ayer Endowed Chair Professor of EE and CS, directing the Stanford Rob
 
 ::: {.speaker-card}
 
+![](../images/speakers/ruchir-puri-round.jpg){width=150px}
+
 ::: {.speaker-info}
 
 **Ruchir Puri** — *IBM Research*
@@ -33,7 +35,7 @@ William E. Ayer Endowed Chair Professor of EE and CS, directing the Stanford Rob
 
 Chief Scientist of IBM Research, IBM Fellow, and Vice President of IBM Corporate Technology and Technical Community. He previously led IBM Watson as its CTO and Chief Architect, and has held technical and research leadership roles across IBM's AI businesses.
 
-**Talk: "Dawn of a New Era: Reimaging Designing Hardware and Software of systems with Intelligent Machines"**
+**Talk: "Dawn of a New Era: Reimagining Designing Hardware and Software of systems with Intelligent Machines"**
 
 :::
 

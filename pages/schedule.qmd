@@ -12,7 +12,7 @@ The NeurIPS 2026 Workshop on AI for Chip Design takes place on **December 12th, 
 | 08:45 – 09:45 | **Keynote** — Prof. Subhasish Mitra: *New AI-Ready Verification Enables AI-Boosted Chip Design* |
 | 09:45 – 10:00 | **Best Paper Presentation** — *SGAnalog: An End-to-End Circuit Benchmark from Open-Source Silicon Tapeouts*, Yueting Li et al. |
 | 10:00 – 11:00 | Poster Session & Coffee Break |
-| 11:00 – 12:00 | **Keynote** — Dr. Ruchir Puri: *Dawn of a New Era: Reimaging Designing Hardware and Software of systems with Intelligent Machines* |
+| 11:00 – 12:00 | **Keynote** — Dr. Ruchir Puri: *Dawn of a New Era: Reimagining Designing Hardware and Software of systems with Intelligent Machines* |
 | 12:00 – 12:30 | **Paper Presentations** — *Trace, Repair, Verify: Agentic Analog Layout with gLayout*, Minxing Chu et al.<br>*Policy-Guided Monte-Carlo Tree Search for CAD-Grounded PCB Routing*, Won-Seok Choi et al. |
 | 12:30 – 14:00 | Lunch Break |
 | 14:00 – 15:00 | **Paper Presentations** — *Beyond Equivalence: Task-Level Verification Unlocks Architectural Optimizations by LLM Agents*, Felix Arnold et al.<br>*AgentDSE: Reasoning-Augmented Architectural Design Space Exploration*, Chenyu Wang et al.<br>*The Missing Knowledge Layer for Agentic EDA: Versioned Tool Documentation, LLM-Mined Ontologies, and Live Project Memory for Autonomous PPA Closure*, Shabd Sahni et al.<br>*Chip Protection Area Design: Dataset and Evaluation*, Zi Hen Lin et al. |
