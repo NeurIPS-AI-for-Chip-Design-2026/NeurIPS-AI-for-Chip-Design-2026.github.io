@@ -12,6 +12,8 @@ website:
     left:
       - href: pages/cfp.qmd
         text: Call for Papers
+      - href: pages/schedule.qmd
+        text: Schedule
       - href: pages/organizers.qmd
         text: Organizers
       - href: pages/speakers.qmd
