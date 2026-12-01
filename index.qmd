@@ -81,6 +81,7 @@ The goal is to foster discussion between the machine learning, electronic design
 
 ## News
 
+- **December 1st 2026** - Happy hour announced: join us at [Monsieur Maillot](https://maps.app.goo.gl/bLHEqFrUPGMjV8MA9) after the workshop, 18:15 – 21:15.
 - **November 30th 2026** - Final workshop schedule published.
 - **November 16th 2026** - Camera-ready papers are now available on [OpenReview](https://openreview.net/group?id=NeurIPS.cc/2026/Workshop/AI4ChipDesign).
 - **November 12th 2026** - Venue change: the workshop moves to the Palais des Congrès de Paris, same venue as the main NeurIPS 2026 conference.
@@ -112,7 +113,7 @@ Submission is now closed. Accepted papers have been notified, and camera-ready p
 | 16:00 – 17:00 | Poster Session & Coffee Break |
 | 17:00 – 18:15 | **Industry Presentations & Panel** — Harald Kröll (Chipmind), Valerio Tenace (Chipnexus), Simon Mahns (Axiom Math), Vamshi Balanaga (Partcl) |
 | 18:15 – 18:30 | Closing Remarks |
-| 18:30 onwards | Meetup at a local bar — hosted by Partcl (details to be announced) |
+| 18:15 – 21:15 | **Happy Hour** at [Monsieur Maillot](https://maps.app.goo.gl/bLHEqFrUPGMjV8MA9) — Brasserie Française, 99 Bd Gouvion-Saint-Cyr, facing the Palais des Congrès — hosted by Partcl |
 
 ## Topics of Interest
 

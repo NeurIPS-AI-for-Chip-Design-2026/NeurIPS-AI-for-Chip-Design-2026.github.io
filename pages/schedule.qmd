@@ -20,4 +20,4 @@ The NeurIPS 2026 Workshop on AI for Chip Design takes place on **December 12th, 
 | 16:00 – 17:00 | Poster Session & Coffee Break |
 | 17:00 – 18:15 | **Industry Presentations & Panel** — Harald Kröll (Chipmind), Valerio Tenace (Chipnexus), Simon Mahns (Axiom Math), Vamshi Balanaga (Partcl) |
 | 18:15 – 18:30 | Closing Remarks |
-| 18:30 onwards | Meetup at a local bar — hosted by Partcl (details to be announced) |
+| 18:15 – 21:15 | **Happy Hour** at [Monsieur Maillot](https://maps.app.goo.gl/bLHEqFrUPGMjV8MA9) — Brasserie Française, 99 Bd Gouvion-Saint-Cyr, facing the Palais des Congrès — hosted by Partcl |
