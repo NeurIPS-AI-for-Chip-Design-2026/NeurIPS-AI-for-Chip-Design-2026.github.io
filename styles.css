@@ -171,6 +171,18 @@ td {
 }
 tr:nth-child(even) { background-color: var(--light-bg); }
 
+/* Paper items inside schedule table cells */
+td .paper-item {
+  display: block;
+  margin: 0.3rem 0 0;
+  padding-left: 1.1rem;
+  text-indent: -1.1rem;
+}
+td .paper-item::before {
+  content: "▪ ";
+  color: var(--accent-color);
+}
+
 /* ---------- Hero Section ------------------------------------------------ */
 .hero {
   text-align: center;
