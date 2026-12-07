@@ -2,7 +2,7 @@
 title: "Speakers"
 ---
 
-![AI4ChipDesign — NeurIPS 2026](../images/brand/logo.jpg){width=100%}
+![AI4ChipDesign — NeurIPS 2026](../images/brand/logo-clean.png){width=100%}
 
 ## Keynote Speakers
 

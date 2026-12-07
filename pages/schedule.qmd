@@ -2,7 +2,7 @@
 title: "Schedule"
 ---
 
-![AI4ChipDesign — NeurIPS 2026](../images/brand/logo.jpg){width=100%}
+![AI4ChipDesign — NeurIPS 2026](../images/brand/logo-clean.png){width=100%}
 
 The NeurIPS 2026 Workshop on AI for Chip Design takes place on **December 12th, 2026** at the **Palais des Congrès de Paris** (2 Pl. de la Porte Maillot, 75017 Paris, France) — the same venue as the main NeurIPS 2026 conference. Workshop sessions take place in **Room 353**; the poster sessions are held in the **Neuilly hall** (poster boards 614–640).
 

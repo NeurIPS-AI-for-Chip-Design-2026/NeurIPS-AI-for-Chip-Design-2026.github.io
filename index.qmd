@@ -4,7 +4,7 @@ page-layout: full
 ---
 
 ::: {.hero}
-![AI4ChipDesign — NeurIPS 2026 Workshop](images/brand/banner.jpg){width=100%}
+![AI4ChipDesign — NeurIPS 2026 Workshop](images/brand/banner-clean.png){width=100%}
 
 <h1 class="visually-hidden">AI for Chip Design — NeurIPS 2026 Workshop</h1>
 
@@ -57,7 +57,7 @@ Get in touch with the organizers.
 :::
 :::
 
-![](images/brand/lines-tight.jpg){.gold-divider}
+![](images/brand/lines-clean.png){.gold-divider}
 
 ---
 
@@ -96,7 +96,7 @@ The goal is to foster discussion between the machine learning, electronic design
 
 Submission is now closed. Accepted papers have been notified, and camera-ready papers are available on [OpenReview](https://openreview.net/group?id=NeurIPS.cc/2026/Workshop/AI4ChipDesign).
 
-![](images/brand/lines-tight.jpg){.gold-divider}
+![](images/brand/lines-clean.png){.gold-divider}
 
 ## Workshop Schedule
 
@@ -139,7 +139,7 @@ We particularly encourage submissions that promote reproducibility through open-
 For questions, please contact: neurips-ai-chip-design-2026@bsc.es
 
 ::: {.text-center}
-![](images/brand/logo.jpg){width=70% alt="AI4ChipDesign — NeurIPS 2026"}
+![](images/brand/logo-clean.png){width=70% alt="AI4ChipDesign — NeurIPS 2026"}
 :::
 
 
