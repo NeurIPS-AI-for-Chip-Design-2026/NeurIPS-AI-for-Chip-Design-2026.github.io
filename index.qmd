@@ -81,6 +81,7 @@ The goal is to foster discussion between the machine learning, electronic design
 
 ## News
 
+- **December 10th 2026** - Panel lineup updated: Ruchir Puri (IBM Research) and Omar Hammami (Institut Polytechnique de Paris) join the industry session panel.
 - **December 4th 2026** - Room assignments announced: workshop sessions in Room 353, poster sessions in the Neuilly hall (boards 614–640).
 - **December 1st 2026** - Happy hour announced: join us at [Monsieur Maillot](https://maps.app.goo.gl/bLHEqFrUPGMjV8MA9) after the workshop, 18:30 – 20:30.
 - **November 30th 2026** - Final workshop schedule published.
@@ -112,7 +113,7 @@ Submission is now closed. Accepted papers have been notified, and camera-ready p
 | 14:00 – 15:00 | **Paper Presentations**<span class="paper-item">*Beyond Equivalence: Task-Level Verification Unlocks Architectural Optimizations by LLM Agents*, Felix Arnold et al.</span><span class="paper-item">*AgentDSE: Reasoning-Augmented Architectural Design Space Exploration*, Chenyu Wang et al.</span><span class="paper-item">*The Missing Knowledge Layer for Agentic EDA: Versioned Tool Documentation, LLM-Mined Ontologies, and Live Project Memory for Autonomous PPA Closure*, Shabd Sahni et al.</span><span class="paper-item">*Chip Protection Area Design: Dataset and Evaluation*, Zi Hen Lin et al.</span> |
 | 15:00 – 16:00 | **Paper Presentations**<span class="paper-item">*Constrained Diffusion for Inverse Design of Fabricable Multi-Layer RF Passives from Partial S-Parameter Specifications*, Tommaso Dreossi et al.</span><span class="paper-item">*RouteDiff: Constraint-Aware Latent Diffusion Transformer for PCB Routing*, Han-Seul Jeong et al.</span><span class="paper-item">*Trace2Repair: LLM-Assisted Repair of Processor Performance Models from Simulation Trace Analysis*, Yang Liu and Daniel Mueller-Gritschneder</span><span class="paper-item">*InfiniVerif: Closing the Trust Gap in Agentic Hardware Design via Fully Automated Formal Verification*, Yiran Xia et al.</span> |
 | 16:00 – 17:00 | Poster Session & Coffee Break — Neuilly hall, boards 614–640 |
-| 17:00 – 18:15 | **Industry Presentations & Panel** — Harald Kröll (Chipmind), Valerio Tenace (Chipnexus), Simon Mahns (Axiom Math), Vamshi Balanaga (Partcl) |
+| 17:00 – 18:15 | **Industry Presentations & Panel** — Valerio Tenace (Chipnexus), Vamshi Balanaga (Partcl), Ruchir Puri (IBM Research), Omar Hammami (Institut Polytechnique de Paris) |
 | 18:15 – 18:30 | Closing Remarks |
 | 18:30 – 20:30 | **Happy Hour** at [Monsieur Maillot](https://maps.app.goo.gl/bLHEqFrUPGMjV8MA9) — Brasserie Française, 99 Bd Gouvion-Saint-Cyr, facing the Palais des Congrès — hosted by Partcl |
 

@@ -41,19 +41,7 @@ Chief Scientist of IBM Research, IBM Fellow, and Vice President of IBM Corporate
 
 ## Industry Presentations & Panel
 
-The industry session (17:00 – 18:15) features speakers from our sponsors:
-
-::: {.speaker-card}
-
-::: {.speaker-info}
-
-**Harald Kröll** — *Chipmind*
-
-:::
-
-Co-Founder and CEO of Chipmind (Zürich), building design-aware AI agents for chip design teams.
-
-:::
+The industry session (17:00 – 18:15) features industry presentations and a panel discussion:
 
 
 ::: {.speaker-card}
@@ -73,11 +61,11 @@ Co-Founder and CTO of ChipNexus, developing agentic AI software for semiconducto
 
 ::: {.speaker-info}
 
-**Simon Mahns** — *Axiom Math*
+**Vamshi Balanaga** — *Partcl*
 
 :::
 
-Founding Member of Technical Staff at Axiom Math, working on AI for verification and mathematics. Previously at Meta (PyTorch) and the University of Chicago.
+Co-Founder and CTO of Partcl, building tools to accelerate chip design. Previously built embedded ML models at Apple and robotic systems at Carbon Robotics.
 
 :::
 
@@ -86,11 +74,24 @@ Founding Member of Technical Staff at Axiom Math, working on AI for verification
 
 ::: {.speaker-info}
 
-**Vamshi Balanaga** — *Partcl*
+**Ruchir Puri** — *IBM Research*
 
 :::
 
-Co-Founder and CTO of Partcl, building tools to accelerate chip design. Previously built embedded ML models at Apple and robotic systems at Carbon Robotics.
+Keynote speaker (see above), joining the panel discussion.
+
+:::
+
+
+::: {.speaker-card}
+
+::: {.speaker-info}
+
+**Omar Hammami** — *Institut Polytechnique de Paris*
+
+:::
+
+Full Professor at ENSTA Paris, working on electronic design automation, hardware/software co-design, and FPGA-based acceleration for AI systems.
 
 :::
 
