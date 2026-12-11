@@ -95,4 +95,17 @@ Full Professor at ENSTA Paris, working on electronic design automation, hardware
 
 :::
 
+
+::: {.speaker-card}
+
+::: {.speaker-info}
+
+**Subhasish Mitra** — *Stanford University*
+
+:::
+
+Keynote speaker (see above), joining the panel discussion.
+
+:::
+
 See the full [workshop schedule](schedule.qmd) for talk times.
